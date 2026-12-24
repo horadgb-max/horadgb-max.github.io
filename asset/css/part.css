@@ -127,6 +127,18 @@ h2 { margin: 0; font-size: clamp(40px, 5.3vw, 64px); }
 .reclamnot-steps i { width: 5px; height: 5px; border-radius: 50%; background: var(--gold-light); }
 .project-art-reclamnot .project-art-footer { z-index: 1; color: #d1d4c5; }
 .project-art-reclamnot .project-art-footer span:last-child { color: var(--gold-light); font: 8px var(--mono); letter-spacing: .03em; }
+.project-art-orientabac { min-height: 350px; isolation: isolate; background: radial-gradient(ellipse at 80% 25%, #6c7046 0, #3a482e 40%, #1b281e 82%); color: #eee9d8; }
+.project-art-orientabac::before { position: absolute; z-index: -1; content: ''; width: 300px; height: 300px; right: -70px; top: 21px; border: 1px solid rgba(230, 209, 143, .34); border-radius: 50%; box-shadow: 0 0 0 30px rgba(230, 209, 143, .035), 0 0 0 65px rgba(230, 209, 143, .025); }
+.orientabac-brand { position: absolute; z-index: 1; left: 7%; top: 41%; display: flex; align-items: center; gap: 15px; transform: translateY(-50%); }
+.orientabac-monogram { width: 55px; height: 55px; flex: 0 0 55px; display: grid; place-items: center; border: 1px solid rgba(230, 209, 143, .75); border-radius: 8px 20px 8px 20px; color: var(--gold-light); font: 600 16px var(--display); }
+.orientabac-brand > div { display: grid; gap: 7px; }
+.orientabac-kicker { color: #d0cfba; font: 8px var(--mono); letter-spacing: .1em; }
+.orientabac-brand strong { color: #f1eee4; font: 600 clamp(25px, 3.2vw, 36px)/.97 var(--display); letter-spacing: -.06em; }
+.orientabac-path { position: absolute; z-index: 1; left: 7%; bottom: 67px; display: flex; align-items: center; gap: 8px; }
+.orientabac-path span { padding: 8px 10px; border: 1px solid rgba(230, 209, 143, .28); color: #e5dec4; background: rgba(14, 26, 18, .27); font: 8px var(--mono); }
+.orientabac-path i { width: 12px; height: 1px; background: var(--gold-light); }
+.project-art-orientabac .project-art-footer { z-index: 1; color: #d1d4c5; }
+.project-art-orientabac .project-art-footer span:last-child { color: var(--gold-light); font: 8px var(--mono); letter-spacing: .03em; }
 .project-art-one { background: #a8aa79; color: #172118; }
 .project-art-two { background: #293b2d; color: #e2d8bb; }
 .project-art-three { background: #4b4834; color: #e6d9b7; }
@@ -224,6 +236,7 @@ h2 { margin: 0; font-size: clamp(40px, 5.3vw, 64px); }
   .project-art-educ { min-height: 310px; }
   .project-art-university { min-height: 310px; }
   .project-art-reclamnot { min-height: 310px; }
+  .project-art-orientabac { min-height: 310px; }
   .demo-note { line-height: 1.6; }
   .skills-layout { display: block; margin-top: 38px; }
   .skills-intro { font-size: 12px; margin-top: 16px; }
