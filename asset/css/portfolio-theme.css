@@ -79,6 +79,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--pink); outline-
 }
 .certificate h3 { margin: 0 0 5px; font: 600 17px var(--display); }
 .certificate p { margin: 0; color: var(--muted); font-size: 14px; }
+.certificate + .certificate { margin-top: 12px; }
+.certificate .underlined-link { margin-top: 8px; }
 
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1.2fr .8fr; gap: 25px; }
